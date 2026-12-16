@@ -18,6 +18,7 @@
 ## Math
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2413-smallest-even-multiple](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
@@ -31,4 +32,24 @@
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
