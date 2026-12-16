@@ -1,15 +1,13 @@
 class Solution {
     public int countDigits(int num) {
          int count=0;
-         int temp=num;
-         while(temp!=0){
-            int digit=temp%10;
-            if(num%digit==0){
-                count++;
-
+         int div=1;
+         while(div<=num){
+            int ld=(num%(div*10)/div);
+            if(num%ld==0){
+            count++;
             }
-            temp=temp/10;
+            div=div*10;
          }
          return count;
-    }
-}
+    }}
