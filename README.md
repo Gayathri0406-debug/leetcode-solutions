@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0001-two-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1572-matrix-diagonal-sum](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
 | [2614-prime-in-diagonal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
@@ -19,6 +20,7 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Math
 |  |
@@ -27,6 +29,7 @@
 | [0292-nim-game](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0507-perfect-number) |
+| [0628-maximum-product-of-three-numbers](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1323-maximum-69-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
