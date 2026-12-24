@@ -9,6 +9,7 @@
 | [0217-contains-duplicate](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1572-matrix-diagonal-sum](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
+| [2614-prime-in-diagonal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 ## Hash Table
 |  |
 | ------- |
@@ -32,6 +33,7 @@
 | [2119-a-number-after-a-double-reversal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2413-smallest-even-multiple](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2614-prime-in-diagonal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2652-sum-multiples](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Binary Search
@@ -42,6 +44,7 @@
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
+| [2614-prime-in-diagonal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 ## Brainteaser
 |  |
 | ------- |
@@ -82,4 +85,5 @@
 |  |
 | ------- |
 | [1572-matrix-diagonal-sum](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
+| [2614-prime-in-diagonal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 <!---LeetCode Topics End-->
