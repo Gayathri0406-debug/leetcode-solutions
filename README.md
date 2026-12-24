@@ -33,6 +33,7 @@
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1323-maximum-69-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1688-count-of-matches-in-tournament](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2413-smallest-even-multiple](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -89,4 +90,8 @@
 | ------- |
 | [1572-matrix-diagonal-sum](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
 | [2614-prime-in-diagonal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
+## Simulation
+|  |
+| ------- |
+| [1688-count-of-matches-in-tournament](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 <!---LeetCode Topics End-->
