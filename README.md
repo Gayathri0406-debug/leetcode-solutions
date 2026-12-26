@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0001-two-sum) |
+| [0054-spiral-matrix](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -93,12 +94,14 @@
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 | [2614-prime-in-diagonal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 ## Bit Manipulation
 |  |
