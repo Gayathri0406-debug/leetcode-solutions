@@ -32,6 +32,7 @@
 | [0628-maximum-product-of-three-numbers](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1323-maximum-69-number](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1323-maximum-69-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2119-a-number-after-a-double-reversal) |
@@ -94,4 +95,8 @@
 |  |
 | ------- |
 | [1688-count-of-matches-in-tournament](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
