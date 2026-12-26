@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0001-two-sum) |
+| [0066-plus-one](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -27,6 +28,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0066-plus-one) |
 | [0292-nim-game](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0507-perfect-number](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0507-perfect-number) |
