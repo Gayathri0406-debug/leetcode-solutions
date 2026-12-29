@@ -47,6 +47,7 @@
 | [2652-sum-multiples](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3099-harshad-number](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/3099-harshad-number) |
+| [3959-check-good-integer](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/3959-check-good-integer) |
 ## Binary Search
 |  |
 | ------- |
@@ -105,6 +106,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [1688-count-of-matches-in-tournament](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
+| [3959-check-good-integer](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/3959-check-good-integer) |
 ## Bit Manipulation
 |  |
 | ------- |
