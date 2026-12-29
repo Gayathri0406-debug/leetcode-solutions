@@ -46,6 +46,7 @@
 | [2614-prime-in-diagonal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2652-sum-multiples](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3099-harshad-number](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/3099-harshad-number) |
 ## Binary Search
 |  |
 | ------- |
