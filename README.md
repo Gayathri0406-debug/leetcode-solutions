@@ -52,6 +52,7 @@
 | [1688-count-of-matches-in-tournament](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2119-a-number-after-a-double-reversal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2119-a-number-after-a-double-reversal) |
 | [2413-smallest-even-multiple](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
+| [2469-convert-the-temperature](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2614-prime-in-diagonal](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [2652-sum-multiples](https://github.com/Gayathri0406-debug/leetcode-solutions/tree/master/2652-sum-multiples) |
